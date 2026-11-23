@@ -1937,6 +1937,55 @@ export const audiences: Audience[] = [
     featured: ["guide-editor", "pdf-system", "tinnitus-pro", "evolution", "workflow-builder", "pro-portal"],
     resume: "/resumes/dru-martin-resume-wrapbook.pdf",
   },
+  {
+    slug: "qualified",
+    company: "Qualified",
+    role: "Lead Product Designer, AI Products",
+    intro: [
+      "I spent seven years designing CRM, sales pipeline, and marketing automation at SharpSpring. Since 2024 I've been the lead designer at Neurotone AI, designing around AI that acts on its own.",
+      "I put the most relevant work first. Each case study below maps to something in your posting. This site is public, so there's no password.",
+    ],
+    matches: [
+      {
+        need: "Shaping how an AI thinks and improves",
+        evidence:
+          "I designed and built an editor that teaches our AI translator. When a reviewer fixes a line, the editor asks why, and the reasons become lessons in the translation prompt: one reviewer's 26 comments became 6 lessons every future translation starts with.",
+        slug: "guide-editor",
+      },
+      {
+        need: "Trust when the AI acts on its own",
+        evidence:
+          "For Familiar Voices, where a family member's voice is cloned for training, I designed the invite, disclosure, preview, and the ability to revoke it.",
+        slug: "voices",
+      },
+      {
+        need: "Credible, not uncanny",
+        evidence:
+          "Our avatar guide sounded robotic at launch, and patients asked to turn it off. I took it out of wrong answers, showed it less often, and gave it far more to say, and patients responded well.",
+        slug: "evolution",
+      },
+      {
+        need: "Enterprise sales and multi-step automation",
+        evidence:
+          "At SharpSpring I designed the lead record, pipeline reports, and the Visual Workflow Builder for multi-step automation, launched beside the legacy builder with opt-in, a sunset date, and support-assisted migration.",
+        slug: "workflow-builder",
+      },
+      {
+        need: "Defining the problem without a brief",
+        evidence:
+          "I designed Tinnitus Pro from scratch in under four months, from competitive research and audiologist interviews to working prototypes tested with clinicians.",
+        slug: "tinnitus-pro",
+      },
+      {
+        need: "Faster with agents",
+        evidence:
+          "I built a case study pipeline where an agent fits writers' copy into a coded template, with its rules packaged in a Claude project my teammates use. The whole library regenerates in under thirty seconds.",
+        slug: "pdf-system",
+      },
+    ],
+    featured: ["guide-editor", "voices", "evolution", "workflow-builder", "tinnitus-pro", "pdf-system"],
+    resume: "/resumes/dru-martin-resume-qualified.pdf",
+  },
 ];
 
 export function getAudience(slug: string): Audience | undefined {
