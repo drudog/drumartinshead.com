@@ -1986,6 +1986,55 @@ export const audiences: Audience[] = [
     featured: ["guide-editor", "voices", "evolution", "workflow-builder", "tinnitus-pro", "pdf-system"],
     resume: "/resumes/dru-martin-resume-qualified.pdf",
   },
+  {
+    slug: "lingraphica",
+    company: "Lingraphica",
+    role: "Sr. Product Designer",
+    intro: [
+      "Since 2024 I've been the lead designer at Neurotone AI on Lace Pro: a portal where clinicians enroll and follow patients, and therapy software patients use at home. Our patients are mostly older adults, and some of our partners are speech-language pathologists.",
+      "I put the most relevant work first. Each case study below maps to something in your posting.",
+    ],
+    matches: [
+      {
+        need: "A clinician portal like MyNav",
+        evidence:
+          "I designed the Pro Portal, where providers enroll patients during the visit and follow their progress. Patients sign in with just a phone number, a deliberate choice for an older population.",
+        slug: "pro-portal",
+      },
+      {
+        need: "Accessible across device, web, and mobile",
+        evidence:
+          "Lace Pro runs on iOS, Android, and desktop. I design for bigger buttons, simpler flows, and less cognitive load, and I worked every clinic theme to WCAG AAA contrast. It also shows the avatar guide I reworked after launch when patients asked to turn it off.",
+        slug: "evolution",
+      },
+      {
+        need: "Discovery with clinicians, then prototypes",
+        evidence:
+          "Tinnitus Pro had no product to copy. I started with competitive research, clinical literature, and audiologist interviews, then iterated working prototypes with clinicians. In an April 2026 first look, 40% of patients with bothersome tinnitus reached clinically meaningful improvement.",
+        slug: "tinnitus-pro",
+      },
+      {
+        need: "Responsible AI people can understand",
+        evidence:
+          "For Familiar Voices, where a family member's voice is cloned for training, I designed the invite, disclosure, preview, and the ability to revoke it, so families stay in control.",
+        slug: "voices",
+      },
+      {
+        need: "AI as a repeatable part of the workflow",
+        evidence:
+          "I designed and built an editor that teaches our AI translator. When a reviewer fixes a line, the editor asks why, and the reasons become lessons every future translation starts with.",
+        slug: "guide-editor",
+      },
+      {
+        need: "Complex workflows, tested with users",
+        evidence:
+          "At SharpSpring I ran formal usability studies and designed the Visual Workflow Builder, launched beside the legacy builder with opt-in, a sunset date, and support-assisted migration.",
+        slug: "workflow-builder",
+      },
+    ],
+    featured: ["pro-portal", "evolution", "tinnitus-pro", "voices", "guide-editor", "workflow-builder"],
+    resume: "/resumes/dru-martin-resume-lingraphica.pdf",
+  },
 ];
 
 export function getAudience(slug: string): Audience | undefined {
