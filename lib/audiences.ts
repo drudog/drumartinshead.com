@@ -2035,6 +2035,55 @@ export const audiences: Audience[] = [
     featured: ["pro-portal", "evolution", "tinnitus-pro", "voices", "guide-editor", "workflow-builder"],
     resume: "/resumes/dru-martin-resume-lingraphica.pdf",
   },
+  {
+    slug: "surveymonkey",
+    company: "SurveyMonkey",
+    role: "Lead Product Designer, Incubator",
+    intro: [
+      "I spent most of 14 years in product design on B2B SaaS at SharpSpring and Constant Contact. Since 2024 I've been the lead designer at Neurotone AI, taking new products from zero to live, built fast with AI and shipped in code.",
+      "I put the most relevant work first. Each case study below maps to something in your posting.",
+    ],
+    matches: [
+      {
+        need: "Prototype in code, then ship it",
+        evidence:
+          "I designed and built an editor for our AI-translated guides, used by reviewers who aren't designers. When a reviewer fixes the AI's line, the editor asks why, and the reasons become lessons every future translation starts with. It went through code review with our engineers and is in production.",
+        slug: "guide-editor",
+      },
+      {
+        need: "Zero designs to a live product",
+        evidence:
+          "I designed Tinnitus Pro end to end in under four months, from competitive research and audiologist interviews to working prototypes iterated with clinicians. It shares one app and one login with Lace Pro.",
+        slug: "tinnitus-pro",
+      },
+      {
+        need: "Trust and user control with AI",
+        evidence:
+          "For Familiar Voices, where AI clones a family member's voice for training, I designed the invite, disclosure, preview, and the ability to revoke it, so families control what the AI does with their voice.",
+        slug: "voices",
+      },
+      {
+        need: "AI-native workflows with guardrails",
+        evidence:
+          "I built a case study pipeline where an agent fits writers' copy into a coded template under rules I wrote. The whole library regenerates in under thirty seconds.",
+        slug: "pdf-system",
+      },
+      {
+        need: "Coaching designers and raising the bar",
+        evidence:
+          "I led a team of five at Constant Contact through critique and structured feedback, and I've coached designers on prototyping in code and working with AI.",
+        slug: "leadership",
+      },
+      {
+        need: "Complex SaaS, changed without breaking customers",
+        evidence:
+          "At SharpSpring I designed the Visual Workflow Builder for multi-step automation, launched beside the legacy builder with opt-in, a sunset date, and support-assisted migration.",
+        slug: "workflow-builder",
+      },
+    ],
+    featured: ["guide-editor", "tinnitus-pro", "voices", "pdf-system", "leadership", "workflow-builder"],
+    resume: "/resumes/dru-martin-resume-surveymonkey.pdf",
+  },
 ];
 
 export function getAudience(slug: string): Audience | undefined {
