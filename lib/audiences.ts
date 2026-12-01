@@ -2133,6 +2133,54 @@ export const audiences: Audience[] = [
     featured: ["pro-portal", "workflow-builder", "tinnitus-pro", "guide-editor", "leadership", "brand"],
     resume: "/resumes/dru-martin-resume-vetcove.pdf",
   },
+  {
+    slug: "modmed",
+    company: "ModMed",
+    role: "Senior UX Designer, Digital Experience & Transformation",
+    intro: [
+      "For the last two years I've worked the way your posting describes, half building with Claude Code and half designing the core product, as the lead designer at Neurotone AI on an FDA Class II product in nearly 1,500 audiology clinics. Before that I spent seven years designing complex workflows at SharpSpring and led a team of five at Constant Contact.",
+      "I put the most relevant work first. Each case study below maps to something in your posting.",
+    ],
+    matches: [
+      {
+        need: "Live-code prototypes with Claude Code",
+        evidence:
+          "I designed and built an editor for our AI-translated provider guides with Claude Code. It went through code review with our engineers and is in production.",
+        slug: "guide-editor",
+      },
+      {
+        need: "Design tokens into React and TypeScript components",
+        evidence:
+          "When Claude Code builds prototypes and UI for me, it works from my design system's rules, tokens, and components. Color, type, and text size run from variables, so every clinic theme meets WCAG AAA contrast without forking the product.",
+        slug: "brand",
+      },
+      {
+        need: "Technical workflows, simple for people who never open a terminal",
+        evidence:
+          "I'm setting up our monthly partner emails so I build them from the terminal, with Claude driving HubSpot through its CLI and MCP server, while the team edits only the content in HubSpot's editor. I decided what they can edit; everything else never appears in their interface.",
+      },
+      {
+        need: "Complex workflow engines, made visual",
+        evidence:
+          "At SharpSpring I designed the Visual Workflow Builder for multi-step automation and launched it beside the legacy builder with opt-in, a sunset date, and support-assisted migration.",
+        slug: "workflow-builder",
+      },
+      {
+        need: "Design for clinicians in a busy day",
+        evidence:
+          "I designed the Pro Portal to fit inside an appointment: the provider enrolls the patient in the room, and the patient signs in with just a phone number.",
+        slug: "pro-portal",
+      },
+      {
+        need: "Discovery, research, and complete design artifacts",
+        evidence:
+          "I designed Tinnitus Pro end to end in under four months, from competitive research and audiologist interviews to working prototypes iterated with clinicians.",
+        slug: "tinnitus-pro",
+      },
+    ],
+    featured: ["guide-editor", "workflow-builder", "pro-portal", "tinnitus-pro", "brand", "pdf-system"],
+    resume: "/resumes/dru-martin-resume-modmed.pdf",
+  },
 ];
 
 export function getAudience(slug: string): Audience | undefined {
