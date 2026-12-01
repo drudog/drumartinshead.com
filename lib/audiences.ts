@@ -2084,6 +2084,55 @@ export const audiences: Audience[] = [
     featured: ["guide-editor", "tinnitus-pro", "voices", "pdf-system", "leadership", "workflow-builder"],
     resume: "/resumes/dru-martin-resume-surveymonkey.pdf",
   },
+  {
+    slug: "vetcove",
+    company: "Vetcove",
+    role: "Staff Product Designer",
+    intro: [
+      "For the last two years I've designed software that clinics use in the middle of a visit, as the lead designer at Neurotone AI. Before that I spent seven years designing complex workflows at SharpSpring and led a team of five at Constant Contact.",
+      "I put the most relevant work first. Each case study below maps to something in your posting.",
+    ],
+    matches: [
+      {
+        need: "Tools clinics use every day",
+        evidence:
+          "I designed the Pro Portal to fit inside a busy appointment, in nearly 1,500 audiology clinics: the provider enrolls the patient in the room, and the patient signs in with just a phone number. We tested three billing models and landed on unlimited access without patient billing concerns during the exam.",
+        slug: "pro-portal",
+      },
+      {
+        need: "Clarity in complex B2B workflows",
+        evidence:
+          "At SharpSpring I designed the Visual Workflow Builder for multi-step automation and launched it beside the legacy builder with opt-in, a sunset date, and support-assisted migration, so customers weren't forced to switch.",
+        slug: "workflow-builder",
+      },
+      {
+        need: "Concept to implementation, end to end",
+        evidence:
+          "I designed Tinnitus Pro in under four months, from competitive research and audiologist interviews to working prototypes iterated with clinicians.",
+        slug: "tinnitus-pro",
+      },
+      {
+        need: "Prototype quickly, ship with engineers",
+        evidence:
+          "I designed and built an editor for our AI-translated provider guides with Claude Code. It went through code review with our engineers and is in production.",
+        slug: "guide-editor",
+      },
+      {
+        need: "Shaping design culture as you scale",
+        evidence:
+          "After Constant Contact acquired SharpSpring, I helped set up the team structure and career ladder and wrote the onboarding docs and job descriptions.",
+        slug: "leadership",
+      },
+      {
+        need: "A design system that holds together",
+        evidence:
+          "At Neurotone I wrote the brand's type rules into the design system so product and marketing share one hierarchy, and color, type, and text size run from variables, so every clinic theme meets WCAG AAA contrast without forking the product.",
+        slug: "brand",
+      },
+    ],
+    featured: ["pro-portal", "workflow-builder", "tinnitus-pro", "guide-editor", "leadership", "brand"],
+    resume: "/resumes/dru-martin-resume-vetcove.pdf",
+  },
 ];
 
 export function getAudience(slug: string): Audience | undefined {
