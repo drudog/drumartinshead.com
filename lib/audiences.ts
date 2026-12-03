@@ -2181,6 +2181,55 @@ export const audiences: Audience[] = [
     featured: ["guide-editor", "workflow-builder", "pro-portal", "tinnitus-pro", "brand", "pdf-system"],
     resume: "/resumes/dru-martin-resume-modmed.pdf",
   },
+  {
+    slug: "future",
+    company: "Future",
+    role: "Senior Product Designer",
+    intro: [
+      "Since 2024 I've been the lead designer at Neurotone AI on Lace Pro, a daily training habit patients keep on their own, tuned by an adaptive engine and backed by a clinician. Most of my work there is behavior change.",
+      "I put the most relevant work first. Each case study below maps to something in your posting.",
+    ],
+    matches: [
+      {
+        need: "Long-term engagement and behavior change",
+        evidence:
+          "I designed the layer that keeps patients training: a visual training map, streaks, a leaderboard, and notifications timed to the moments research showed patients drop off. Adherence to our training runs 38% overall and 61% at best-practice clinics.",
+        slug: "retention",
+      },
+      {
+        need: "Training that's motivating, not a chore",
+        evidence:
+          "Sessions ran close to 20 minutes a day, so I set a 15-minute target and cut the interaction points and stops around the training, not the training itself. I also reworked our avatar guide after patients asked to turn it off.",
+        slug: "evolution",
+      },
+      {
+        need: "Expert workflows alongside the consumer app",
+        evidence:
+          "Clinicians enroll and follow patients in the Pro Portal I designed, built to fit inside a busy appointment.",
+        slug: "pro-portal",
+      },
+      {
+        need: "AI-driven, personalized experiences",
+        evidence:
+          "For Familiar Voices, where AI clones a family member's voice for training, I designed the invite, disclosure, preview, and the ability to revoke it.",
+        slug: "voices",
+      },
+      {
+        need: "Owning a problem space end to end",
+        evidence:
+          "I designed Tinnitus Pro in under four months, from competitive research and audiologist interviews to working prototypes iterated with clinicians.",
+        slug: "tinnitus-pro",
+      },
+      {
+        need: "AI tools that speed up the work",
+        evidence:
+          "I designed and built an editor for our AI-translated guides with Claude Code. Reviewer fixes become lessons for the AI, and the code went through review with our engineers.",
+        slug: "guide-editor",
+      },
+    ],
+    featured: ["retention", "evolution", "pro-portal", "voices", "tinnitus-pro", "guide-editor"],
+    resume: "/resumes/dru-martin-resume-future.pdf",
+  },
 ];
 
 export function getAudience(slug: string): Audience | undefined {
