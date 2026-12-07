@@ -2230,6 +2230,55 @@ export const audiences: Audience[] = [
     featured: ["retention", "evolution", "pro-portal", "voices", "tinnitus-pro", "guide-editor"],
     resume: "/resumes/dru-martin-resume-future.pdf",
   },
+  {
+    slug: "marginedge",
+    company: "MarginEdge",
+    role: "Staff Product Designer I",
+    intro: [
+      "Since 2024 I've been the lead designer at Neurotone AI, where I designed and built a production editor in which AI does the first pass, people check and correct it, and an agent turns their corrections into lessons on its own. Before that I spent seven years at SharpSpring designing the workflows agencies and small businesses ran on.",
+      "I put the most relevant work first. Each case study below maps to something in your posting.",
+    ],
+    matches: [
+      {
+        need: "AI that does part of the job, with people checking and correcting it",
+        evidence:
+          "AI writes the first translation of our guides, and reviewers correct it on the real page. When they change a line the editor asks why, and an agent decides on its own which reasons become lessons for every future translation. Comments are data, never instructions, and every lesson is logged and removable.",
+        slug: "guide-editor",
+      },
+      {
+        need: "Letting people change what the AI can do, or take it back",
+        evidence:
+          "For Familiar Voices, where AI clones a family member's voice for training, I designed the invite, disclosure, preview, and the ability to revoke it.",
+        slug: "voices",
+      },
+      {
+        need: "Deciding when to interrupt someone",
+        evidence:
+          "I designed notifications timed to the moments our research showed patients drop off, alongside the streaks and training map that keep them going on their own.",
+        slug: "retention",
+      },
+      {
+        need: "Workflow-heavy operational software",
+        evidence:
+          "At SharpSpring I designed the Visual Workflow Builder for multi-step automation and moved customers off the legacy builder with opt-in, a sunset date, and support-assisted migration.",
+        slug: "workflow-builder",
+      },
+      {
+        need: "Software that fits a busy shift",
+        evidence:
+          "The Pro Portal fits inside a clinic appointment: the provider enrolls the patient in the room, and the patient signs in with just a phone number.",
+        slug: "pro-portal",
+      },
+      {
+        need: "Patterns other teams adopt",
+        evidence:
+          "The teams adopted the design system I built at Neurotone: themed UI, dynamic font sizes on mobile and desktop, and accessibility standards that hold every theme to WCAG AAA. Claude Code works from its rules too.",
+        slug: "brand",
+      },
+    ],
+    featured: ["guide-editor", "voices", "retention", "workflow-builder", "pro-portal", "brand"],
+    resume: "/resumes/dru-martin-resume-marginedge.pdf",
+  },
 ];
 
 export function getAudience(slug: string): Audience | undefined {
