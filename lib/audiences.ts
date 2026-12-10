@@ -2328,6 +2328,55 @@ export const audiences: Audience[] = [
     featured: ["guide-editor", "workflow-builder", "leadership", "voices", "brand", "pro-portal"],
     resume: "/resumes/dru-martin-resume-buildertrend.pdf",
   },
+  {
+    slug: "quantumhealth",
+    company: "Quantum Health",
+    role: "Senior Product Designer - Clinical Delivery",
+    intro: [
+      "Since 2024 I've been the lead designer at Neurotone AI on Lace Pro, which audiologists prescribe to adults with hearing loss, now in over 1,500 audiology clinics. I designed the patient apps and the Pro Portal clinicians use during a visit, and I build working tools in code with Claude Code.",
+      "I put the most relevant work first. Each case study below maps to something in your posting.",
+    ],
+    matches: [
+      {
+        need: "Designs that fit how care is actually delivered",
+        evidence:
+          "Enrollment happens inside the visit: the audiologist gets the patient's buy-in out loud, enrolls them in the Pro Portal, and the patient gets a text and downloads the app in the exam room, signing in with just a phone number.",
+        slug: "pro-portal",
+      },
+      {
+        need: "Consent and a clear line around what AI does",
+        evidence:
+          "For Familiar Voices, where AI clones a family member's voice for training, I designed the invite, the AI disclosure, a preview, and the ability to revoke it.",
+        slug: "voices",
+      },
+      {
+        need: "Working prototypes built with Claude Code, every change reviewed",
+        evidence:
+          "I designed and built the Guide Editor in code with Claude Code: AI drafts translations of our provider guides, and reviewers correct and approve them before anything publishes. It went through code review with our engineers, and its failure states are designed, not assumed.",
+        slug: "guide-editor",
+      },
+      {
+        need: "Partnering with clinicians",
+        evidence:
+          "I designed Tinnitus Pro end to end in under four months: audiologist interviews up front, then working prototypes iterated with clinicians.",
+        slug: "tinnitus-pro",
+      },
+      {
+        need: "Care that keeps members engaged",
+        evidence:
+          "I designed the training map, streaks, leaderboard, and notifications timed to the moments patients drop off. Adherence to our training runs 38% overall and 61% at best-practice clinics, against under 30% for physical therapy.",
+        slug: "retention",
+      },
+      {
+        need: "Accessible, consistent components",
+        evidence:
+          "The design system I built keeps one or two actions per screen for older adults and holds every clinic theme to WCAG AAA contrast through variables.",
+        slug: "brand",
+      },
+    ],
+    featured: ["pro-portal", "voices", "guide-editor", "tinnitus-pro", "retention", "brand"],
+    resume: "/resumes/dru-martin-resume-quantumhealth.pdf",
+  },
 ];
 
 export function getAudience(slug: string): Audience | undefined {
