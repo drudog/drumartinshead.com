@@ -2279,6 +2279,55 @@ export const audiences: Audience[] = [
     featured: ["guide-editor", "voices", "retention", "workflow-builder", "pro-portal", "brand"],
     resume: "/resumes/dru-martin-resume-marginedge.pdf",
   },
+  {
+    slug: "buildertrend",
+    company: "Buildertrend",
+    role: "Senior Manager, Product Design - AI",
+    intro: [
+      "Since 2024 I've been the hands-on lead designer at Neurotone AI, where I designed and built a production editor in which AI drafts, people review and approve, and an agent acts on its own with every action logged and reversible. Before that I managed product designers for five years at SharpSpring and Constant Contact, and I've consulted on a design-build company's move onto Buildertrend, from leads to jobs to schedules.",
+      "I put the most relevant work first. Each case study below maps to something in your posting.",
+    ],
+    matches: [
+      {
+        need: "When AI drafts for review and when it acts on its own",
+        evidence:
+          "AI drafts the translation of our guides; reviewers correct it on the real page, approve it before it publishes, and can roll it back. When they change a line the editor asks why, and an agent decides on its own which reasons become lessons. Comments are data, never instructions, and every lesson is logged and removable.",
+        slug: "guide-editor",
+      },
+      {
+        need: "Connected workflows people trust to run their business",
+        evidence:
+          "At SharpSpring I designed the Visual Workflow Builder: triggers, filters, actions, and nested workflows, with testing before a workflow goes live, pausing one that misfires, and failure handling. We moved customers off the legacy builder with opt-in, a sunset date, and support-assisted migration.",
+        slug: "workflow-builder",
+      },
+      {
+        need: "Coaching and growing a team of designers",
+        evidence:
+          "I managed designers from 2019 to 2024, most recently a team of five with two senior designers. I ran critique and design reviews, and an intern I brought in from graphic design now leads growth design at Noom.",
+        slug: "leadership",
+      },
+      {
+        need: "Letting people control what the AI does",
+        evidence:
+          "For Familiar Voices, where AI clones a family member's voice for training, I designed the invite, disclosure, preview, and the ability to revoke it.",
+        slug: "voices",
+      },
+      {
+        need: "Agent patterns as reusable components",
+        evidence:
+          "The teams adopted the design system I built at Neurotone: themed UI, dynamic font sizes on mobile and desktop, and WCAG AAA contrast in every theme. Claude Code works from its rules, so AI-built prototypes use real components.",
+        slug: "brand",
+      },
+      {
+        need: "Workflows that fit a busy day",
+        evidence:
+          "The Pro Portal fits inside a clinic appointment: the provider enrolls the patient in the room, and the patient signs in with just a phone number.",
+        slug: "pro-portal",
+      },
+    ],
+    featured: ["guide-editor", "workflow-builder", "leadership", "voices", "brand", "pro-portal"],
+    resume: "/resumes/dru-martin-resume-buildertrend.pdf",
+  },
 ];
 
 export function getAudience(slug: string): Audience | undefined {
