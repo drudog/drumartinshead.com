@@ -2426,6 +2426,55 @@ export const audiences: Audience[] = [
     featured: ["workflow-builder", "guide-editor", "retention", "brand", "leadership", "pro-portal"],
     resume: "/resumes/dru-martin-resume-highlevel.pdf",
   },
+  {
+    slug: "toast",
+    company: "Toast",
+    role: "Senior Product Designer, Kitchen Operations",
+    intro: [
+      "Since 2024 I've been the lead designer at Neurotone AI, where I rebuilt a 20-year-old therapy into Lace Pro: patient apps on iOS, Android, and desktop and a portal clinicians use during a busy appointment, now in nearly 1,500 audiology clinics. Before that I spent seven years at SharpSpring designing the workflows agencies and small businesses ran on.",
+      "I put the most relevant work first. Each case study below maps to something in your posting.",
+    ],
+    matches: [
+      {
+        need: "Workflows that hold up when people are busy",
+        evidence:
+          "Pro Portal enrollment fits inside a clinic appointment: the provider enrolls the patient in the room, and the patient signs in with just a phone number.",
+        slug: "pro-portal",
+      },
+      {
+        need: "Evolving a mature product across roles and devices",
+        evidence:
+          "Lace Pro replaced a 20-year-old therapy with patient apps on iOS, Android, and desktop and a clinician portal. I cut sessions from about 20 to 15 minutes by removing interaction points and stops, and designed how patients recover when a session is interrupted. Adherence to our training runs 38 percent, and 61 percent at our best clinics.",
+        slug: "retention",
+      },
+      {
+        need: "Changing a product people rely on every day",
+        evidence:
+          "At SharpSpring we replaced the automation builder customers ran their marketing on. The Visual Workflow Builder rolled out beside the old one with opt-in, a sunset date, and support-assisted migration, and it let people test a workflow before going live, pause one that misfired, and recover when an action failed.",
+        slug: "workflow-builder",
+      },
+      {
+        need: "Reusable patterns, accessibility, and scannable information",
+        evidence:
+          "The teams adopted the design system I built at Neurotone: themed UI for each clinic, dynamic font sizes on mobile and desktop, and WCAG AAA contrast in every theme. On screens where people scan many items at once, I put the most actionable information first.",
+        slug: "brand",
+      },
+      {
+        need: "Critique and mentoring",
+        evidence:
+          "I managed designers from 2019 to 2024, most recently a team of five with two senior designers. I ran critique and design reviews, and an intern I brought in from graphic design now leads growth design at Noom.",
+        slug: "leadership",
+      },
+      {
+        need: "AI tools to explore and prototype quickly",
+        evidence:
+          "I built an editor in Claude Code for our AI-translated guides. Reviewers correct the draft on the real page, and a fit check turns a line red with how many pixels it's over. Our engineers reviewed the code, and it's been in production since November 2026.",
+        slug: "guide-editor",
+      },
+    ],
+    featured: ["pro-portal", "retention", "workflow-builder", "brand", "leadership", "guide-editor"],
+    resume: "/resumes/dru-martin-resume-toast.pdf",
+  },
 ];
 
 export function getAudience(slug: string): Audience | undefined {
