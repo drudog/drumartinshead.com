@@ -2377,6 +2377,55 @@ export const audiences: Audience[] = [
     featured: ["pro-portal", "voices", "guide-editor", "tinnitus-pro", "retention", "brand"],
     resume: "/resumes/dru-martin-resume-quantumhealth.pdf",
   },
+  {
+    slug: "highlevel",
+    company: "HighLevel",
+    role: "Staff Product Designer",
+    intro: [
+      "I spent seven years at SharpSpring designing marketing automation and CRM for agencies and the small businesses they serve. Since 2024 I've been the lead designer at Neurotone AI across patient apps, a clinician portal, and the design system they run on, and I build working tools in Claude Code.",
+      "I put the most relevant work first. Each case study below maps to something in your posting.",
+    ],
+    matches: [
+      {
+        need: "Automation-heavy experiences that give customers control",
+        evidence:
+          "At SharpSpring I designed the Visual Workflow Builder: triggers, filters, actions, and nested workflows, with testing before a workflow goes live, pausing one that misfires, and failure handling. We designed for agencies first: they could log in as any of their clients, and we gave them API access.",
+        slug: "workflow-builder",
+      },
+      {
+        need: "AI tools for prototyping and real product work",
+        evidence:
+          "I built an editor in Claude Code for our AI-translated guides. AI drafts, native reviewers correct it on the real page, and when they change a line the editor asks why. An agent turns those reasons into lessons: 26 comments became 6. A native French reviewer tested it on a real project, our engineers reviewed the code, and it's been in production since November 2026.",
+        slug: "guide-editor",
+      },
+      {
+        need: "Connecting adjacent surfaces into one coherent experience",
+        evidence:
+          "Lace Pro spans patient apps on iOS, Android, and desktop and the Pro Portal clinicians use. Adherence to our training runs 38 percent, and 61 percent at our best clinics.",
+        slug: "retention",
+      },
+      {
+        need: "Shared patterns, design-system adoption, and accessibility",
+        evidence:
+          "The teams adopted the design system I built at Neurotone across product and marketing: themed UI for each clinic, dynamic font sizes on mobile and desktop, and WCAG AAA contrast in every theme. Claude Code works from its rules, so AI-built prototypes use real components.",
+        slug: "brand",
+      },
+      {
+        need: "Mentoring designers and raising the critique bar",
+        evidence:
+          "I managed designers from 2019 to 2024, most recently a team of five with two senior designers. I ran critique and design reviews, and an intern I brought in from graphic design now leads growth design at Noom.",
+        slug: "leadership",
+      },
+      {
+        need: "Workflows built around how customers actually work",
+        evidence:
+          "The Pro Portal fits inside a clinic appointment: the provider enrolls the patient in the room, and the patient signs in with just a phone number.",
+        slug: "pro-portal",
+      },
+    ],
+    featured: ["workflow-builder", "guide-editor", "retention", "brand", "leadership", "pro-portal"],
+    resume: "/resumes/dru-martin-resume-highlevel.pdf",
+  },
 ];
 
 export function getAudience(slug: string): Audience | undefined {
