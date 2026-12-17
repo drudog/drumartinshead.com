@@ -2475,6 +2475,55 @@ export const audiences: Audience[] = [
     featured: ["pro-portal", "retention", "workflow-builder", "brand", "leadership", "guide-editor"],
     resume: "/resumes/dru-martin-resume-toast.pdf",
   },
+  {
+    slug: "housecallpro",
+    company: "Housecall Pro",
+    role: "Senior Staff Product Designer (Applied AI)",
+    intro: [
+      "Since 2024 I've been the lead designer at Neurotone AI, where I designed and built a production editor in which AI drafts, people correct and approve, and an agent learns from their reasons. Before that I spent seven years at SharpSpring designing the software agencies and small businesses ran on.",
+      "I put the most relevant work first. Each case study below maps to something in your posting.",
+    ],
+    matches: [
+      {
+        need: "Agent behaviors and human-in-the-loop workflows",
+        evidence:
+          "I built an editor in Claude Code for our AI-translated guides. AI drafts, native reviewers correct it on the real page and approve it before it publishes. When they change a line the editor asks why, and reviewer and agent can work it out over consecutive comments. The agent turns those reasons into lessons: 26 comments became 6. Our engineers reviewed the code, and it's been in production since November 2026.",
+        slug: "guide-editor",
+      },
+      {
+        need: "Automation Pros can check, pause, and trust",
+        evidence:
+          "At SharpSpring I designed the Visual Workflow Builder for small businesses and agencies: triggers, filters, actions, and nested workflows, with testing before a workflow goes live, pausing one that misfires, and failure handling. We rolled it out beside the old builder with opt-in, a sunset date, and support-assisted migration.",
+        slug: "workflow-builder",
+      },
+      {
+        need: "Driving team efficiency and quality with AI tools",
+        evidence:
+          "I built integrations that let Claude work in HubSpot email and Google Slides, and our marketing team's production went from days to hours. Claude Code works from my design system's rules, so AI-built prototypes use our real tokens and components.",
+        slug: "brand",
+      },
+      {
+        need: "Consistency and accessibility across surfaces",
+        evidence:
+          "Lace Pro spans patient apps on iOS, Android, and desktop and the Pro Portal clinicians use, on one design system with themed UI for each clinic, dynamic font sizes, and WCAG AAA contrast in every theme. Adherence to our training runs 38 percent, and 61 percent at our best clinics.",
+        slug: "retention",
+      },
+      {
+        need: "Mentoring and coaching designers",
+        evidence:
+          "I managed designers from 2019 to 2024, most recently a team of five with two senior designers. I ran critique and design reviews, and an intern I brought in from graphic design now leads growth design at Noom.",
+        slug: "leadership",
+      },
+      {
+        need: "Workflows that fit a busy workday",
+        evidence:
+          "The Pro Portal fits inside a clinic appointment: the provider enrolls the patient in the room, and the patient signs in with just a phone number.",
+        slug: "pro-portal",
+      },
+    ],
+    featured: ["guide-editor", "workflow-builder", "brand", "retention", "leadership", "pro-portal"],
+    resume: "/resumes/dru-martin-resume-housecallpro.pdf",
+  },
 ];
 
 export function getAudience(slug: string): Audience | undefined {
