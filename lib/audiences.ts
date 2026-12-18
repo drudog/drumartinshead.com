@@ -2524,6 +2524,55 @@ export const audiences: Audience[] = [
     featured: ["guide-editor", "workflow-builder", "brand", "retention", "leadership", "pro-portal"],
     resume: "/resumes/dru-martin-resume-housecallpro.pdf",
   },
+  {
+    slug: "photon",
+    company: "Photon",
+    role: "UX/UI Lead",
+    intro: [
+      "For seven years at SharpSpring I designed the CRM, pipelines, reporting, and workflow automation agencies and small businesses ran on. Since 2024 I've been the lead designer at Neurotone AI, where I designed and built a production human-in-the-loop editor in Claude Code and have built Claude Skills for more than a year.",
+      "I put the most relevant work first. Each case study below maps to something in your posting.",
+    ],
+    matches: [
+      {
+        need: "Human-in-the-loop decision-making and human-AI collaboration",
+        evidence:
+          "I built an editor in Claude Code for our AI-translated guides. AI drafts, native reviewers correct it on the real page and approve it before it publishes. When they change a line the editor asks why, and reviewer and agent can work it out over consecutive comments. The agent turns those reasons into lessons: 26 comments became 6. Our engineers reviewed the code, and it's been in production since November 2026.",
+        slug: "guide-editor",
+      },
+      {
+        need: "Autonomous workflows and complex enterprise processes",
+        evidence:
+          "At SharpSpring I designed the Visual Workflow Builder: triggers, filters, actions, and nested workflows, with testing before a workflow goes live, pausing one that misfires, and failure handling. We rolled it out beside the old builder with opt-in, a sunset date, and support-assisted migration.",
+        slug: "workflow-builder",
+      },
+      {
+        need: "Advanced Claude and Claude Skills",
+        evidence:
+          "I've built Claude Skills for more than a year for our HubSpot emails, Google Slides decks, webinar graphics, and claim updates that have to reach every marketing asset. With integrations that let Claude work in HubSpot email and Google Slides, our marketing team's production went from days to hours.",
+        slug: "brand",
+      },
+      {
+        need: "Figma components, variables, and scalable design systems",
+        evidence:
+          "I built the Lace Pro design system: several hundred components across mobile and desktop, with variables driving color, type, and text size, so each clinic gets its own theme and WCAG AAA contrast holds in every one. Claude Code works from its rules, so AI-built prototypes use our real tokens and components.",
+        slug: "evolution",
+      },
+      {
+        need: "Role-based experiences",
+        evidence:
+          "Lace Pro serves two roles on one system: patients training on iOS, Android, and desktop, and clinicians in the Pro Portal, who enroll a patient during the appointment. Adherence to our training runs 38 percent, and 61 percent at our best clinics.",
+        slug: "pro-portal",
+      },
+      {
+        need: "Client-facing presentations and mentoring designers",
+        evidence:
+          "In the last two months I pitched two consulting clients, Insignia Films on a website rebuild and Atlantic Design, and won both; both projects are under way. I started at an agency, and I managed designers from 2019 to 2024, most recently a team of five with two senior designers.",
+        slug: "leadership",
+      },
+    ],
+    featured: ["guide-editor", "workflow-builder", "brand", "evolution", "pro-portal", "leadership"],
+    resume: "/resumes/dru-martin-resume-photon.pdf",
+  },
 ];
 
 export function getAudience(slug: string): Audience | undefined {
