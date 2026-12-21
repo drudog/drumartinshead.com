@@ -2573,6 +2573,55 @@ export const audiences: Audience[] = [
     featured: ["guide-editor", "workflow-builder", "brand", "evolution", "pro-portal", "leadership"],
     resume: "/resumes/dru-martin-resume-photon.pdf",
   },
+  {
+    slug: "ticketmaster",
+    company: "Ticketmaster",
+    role: "Senior Product Design Manager - B2B",
+    intro: [
+      "Most of my career has been B2B operational software. From 2019 to 2024 I managed product designers at SharpSpring and Constant Contact, where I designed bulk actions and multi-step automation for agencies and the businesses they serve. Since 2024 I've been the hands-on lead designer at Neurotone AI, with one design system across iOS, Android, desktop, and a web portal, and AI workflows that take manual work off people's plates.",
+      "I put the most relevant work first. Each case study below maps to something in your posting.",
+    ],
+    matches: [
+      {
+        need: "Leading, hiring, and retaining a team of designers",
+        evidence:
+          "I managed designers from 2019 to 2024. I hired to grow the team from two to four, then led a team of five with two senior designers through an acquisition and a reorg. When I couldn't get a senior role opened for a designer who was ready, I gave her ownership of our design system; she stayed through the acquisition and beyond.",
+        slug: "leadership",
+      },
+      {
+        need: "Bulk operations for high-volume, detail-heavy work",
+        evidence:
+          "At SharpSpring I designed the contact table's filtering, search, and bulk actions, and the Visual Workflow Builder for multi-step automation, with testing before a workflow goes live, pausing one that misfires, and failure handling. We designed for agencies first: they could log in as any of their clients.",
+        slug: "workflow-builder",
+      },
+      {
+        need: "One framework across responsive web and native mobile",
+        evidence:
+          "I built the design system the product and marketing teams adopted at Neurotone, across iOS, Android, desktop, and the Pro Portal: themed UI per clinic, dynamic font sizes on mobile and desktop, and WCAG AAA contrast in every theme. Claude Code works from its rules, so AI-built prototypes use real components.",
+        slug: "brand",
+      },
+      {
+        need: "AI-assisted workflows that cut manual, repetitive work",
+        evidence:
+          "AI drafts the translation of our provider guides; native reviewers correct it on the real layout and approve it before it publishes, and an agent turns their reasons into lessons for the next translation. My HubSpot and Google Slides integrations brought the marketing team's production down to hours instead of days.",
+        slug: "guide-editor",
+      },
+      {
+        need: "Tools for people working under real-world time pressure",
+        evidence:
+          "The Pro Portal fits inside a clinic appointment: the provider enrolls the patient in the room, and the patient signs in with just a phone number.",
+        slug: "pro-portal",
+      },
+      {
+        need: "Design as the decision-maker, defended with evidence",
+        evidence:
+          "Stakeholders called my mid-session celebration moments childish and unnecessary. I came back with new animations and competitive research, built them into the answer reveal so they added no time, and they shipped.",
+        slug: "evolution",
+      },
+    ],
+    featured: ["leadership", "workflow-builder", "brand", "guide-editor", "pro-portal", "evolution"],
+    resume: "/resumes/dru-martin-resume-ticketmaster.pdf",
+  },
 ];
 
 export function getAudience(slug: string): Audience | undefined {
